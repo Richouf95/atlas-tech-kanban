@@ -48,6 +48,11 @@
     "y-protocols": "^1.0.6",
     "yjs": "^13.6.18"
   },
+  "overrides": {
+    "@auth/mongodb-adapter": {
+      "mongodb": "$mongodb"
+    }
+  },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20",
