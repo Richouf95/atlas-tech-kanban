@@ -31,8 +31,8 @@
     "bcryptjs": "^2.4.3",
     "frontend": "file:",
     "material-ui-popup-state": "^5.1.2",
-    "mongodb": "^6.8.0",
-    "mongoose": "^8.5.4",
+    "mongodb": "^7.10.1",
+    "mongoose": "^9.13.6",
     "next": "^14.2.12",
     "next-auth": "^4.24.7",
     "react": "^18",
@@ -47,6 +47,11 @@
     "y-prosemirror": "^1.2.12",
     "y-protocols": "^1.0.6",
     "yjs": "^13.6.18"
+  },
+  "overrides": {
+    "@auth/mongodb-adapter": {
+      "mongodb": "$mongodb"
+    }
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
